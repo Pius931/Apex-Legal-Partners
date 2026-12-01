@@ -3,16 +3,11 @@ description: File a bug report
 title: "[BUG] "
 labels: ["bug"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Thanks for taking the time to fill out this bug report!
   - type: textarea
-    id: what-happened
+    id: description
     attributes:
-      label: What happened?
-      description: Also tell us, what did you expect to happen?
-      placeholder: Tell us what you see!
+      label: Description
+      description: A clear and concise description of what the bug is.
     validations:
       required: true
   - type: textarea
@@ -26,15 +21,34 @@ body:
         4. See error
     validations:
       required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+      description: What did you expect to happen?
+    validations:
+      required: true
   - type: dropdown
     id: severity
     attributes:
       label: Severity
+      description: How broken is the system?
       options:
-        - Blocker (Cannot test further)
-        - Critical (Major feature broken)
-        - Major (Feature works but with significant issues)
+        - Blocker (Cannot test further/System down)
+        - Critical (Major feature broken, no workaround)
+        - Major (Feature works, but with significant issues)
         - Minor (Cosmetic or small issue)
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How fast does this need to be fixed?
+      options:
+        - High (Fix ASAP)
+        - Medium (Fix in next sprint/release)
+        - Low (Fix when there is time)
     validations:
       required: true
   - type: dropdown
@@ -47,10 +61,10 @@ body:
         - Local Dev
     validations:
       required: true
-  - type: input
-    id: test-case-id
+  - type: textarea
+    id: media
     attributes:
-      label: Test Case ID
-      placeholder: e.g., TC-AUTH-001
+      label: Screenshots / Videos / Logs
+      description: Drag and drop screenshots or videos here to help explain the problem. (You can also paste console logs).
     validations:
       required: false
