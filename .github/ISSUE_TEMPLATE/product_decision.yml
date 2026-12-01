@@ -1,33 +1,28 @@
-name: Product Decision
-description: Document a decision regarding the product
+name: Product Decision / Clarification
+description: Flag a conflict or ask the PM for a decision
 title: "[DECISION] "
-labels: ["decision"]
+labels: ["decision-needed"]
 body:
   - type: textarea
-    id: description
+    id: problem
     attributes:
-      label: Description / Context
-      description: What is the context surrounding this decision?
+      label: Problem / Conflict
+      description: What did you find during testing? What are the conflicting things?
+      placeholder: "I found that the login page requires an OTP, but the PRD says OTP is optional..."
     validations:
       required: true
   - type: textarea
     id: decision
     attributes:
-      label: The Decision
-      description: What exactly has been decided?
-    validations:
-      required: true
-  - type: textarea
-    id: rationale
-    attributes:
-      label: Rationale / Why
-      description: Why was this decision made? What alternatives were considered?
+      label: What decision is needed?
+      description: What exactly do you need the PM to clarify?
+      placeholder: "Should the agent implement mandatory OTP or optional OTP?"
     validations:
       required: true
   - type: textarea
     id: media
     attributes:
-      label: Supporting Media
-      description: Drag and drop any supporting screenshots or videos here.
+      label: Screenshots / Videos
+      description: Drag and drop any screenshots showing the issue.
     validations:
       required: false
