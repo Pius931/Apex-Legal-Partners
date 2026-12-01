@@ -1,0 +1,26 @@
+name: Recommendation
+description: Suggest an improvement or new idea
+title: "[RECOMMENDATION] "
+labels: ["recommendation"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is your recommendation?
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected Benefit / Impact
+      description: Why should we do this? What value does it add?
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots / Videos / Mockups
+      description: Drag and drop any visual references here.
+    validations:
+      required: false
