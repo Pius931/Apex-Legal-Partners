@@ -1,0 +1,33 @@
+name: Product Decision
+description: Document a decision regarding the product
+title: "[DECISION] "
+labels: ["decision"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description / Context
+      description: What is the context surrounding this decision?
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: The Decision
+      description: What exactly has been decided?
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale / Why
+      description: Why was this decision made? What alternatives were considered?
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Supporting Media
+      description: Drag and drop any supporting screenshots or videos here.
+    validations:
+      required: false
