@@ -1,0 +1,56 @@
+name: Bug Report
+description: File a bug report
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report!
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also tell us, what did you expect to happen?
+      placeholder: Tell us what you see!
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Click on '....'
+        3. Scroll down to '....'
+        4. See error
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Blocker (Cannot test further)
+        - Critical (Major feature broken)
+        - Major (Feature works but with significant issues)
+        - Minor (Cosmetic or small issue)
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Staging
+        - Production
+        - Local Dev
+    validations:
+      required: true
+  - type: input
+    id: test-case-id
+    attributes:
+      label: Test Case ID
+      placeholder: e.g., TC-AUTH-001
+    validations:
+      required: false
