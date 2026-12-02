@@ -34,10 +34,9 @@ body:
       label: Severity
       description: How broken is the system?
       options:
-        - Blocker (Cannot test further/System down)
-        - Critical (Major feature broken, no workaround)
-        - Major (Feature works, but with significant issues)
-        - Minor (Cosmetic or small issue)
+        - High
+        - Medium
+        - Low
     validations:
       required: true
   - type: dropdown
@@ -46,9 +45,9 @@ body:
       label: Priority
       description: How fast does this need to be fixed?
       options:
-        - High (Fix ASAP)
-        - Medium (Fix in next sprint/release)
-        - Low (Fix when there is time)
+        - High 
+        - Medium 
+        - Low 
     validations:
       required: true
   - type: dropdown
@@ -58,7 +57,7 @@ body:
       options:
         - Staging
         - Production
-        - Local Dev
+        - Dev
     validations:
       required: true
   - type: textarea
